@@ -55,6 +55,7 @@ import java.io.File
 
 private val opzioniRapideColonne = listOf(1, 3, 5, 10)
 
+@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
 @Composable
 fun SchermataPrincipale(viewModel: GeneratoreViewModel = viewModel()) {
     val stato by viewModel.uiState.collectAsState()

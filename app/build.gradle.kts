@@ -34,6 +34,9 @@ android {
     }
     kotlinOptions {
         jvmTarget = "17"
+        // Material 3 ha diverse API ancora "sperimentali" (TopAppBar, FilterChip, ecc.):
+        // questa opzione evita di dover annotare ogni singolo utilizzo con @OptIn.
+        freeCompilerArgs += listOf("-opt-in=androidx.compose.material3.ExperimentalMaterial3Api")
     }
 
     buildFeatures {
